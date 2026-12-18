@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Select your seminar session and claim your certificate.">
+  <title>Welcome | Certificate Claim Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="welcome">
+  <main class="page-shell welcome-shell">
+    <section class="welcome-card">
+      <div class="brand-icon" aria-hidden="true">✦</div>
+      <p class="eyebrow">CERTIFICATE CLAIM PORTAL</p>
+      <h1>Celebrate your participation.</h1>
+      <p class="intro">Welcome! Select the seminar session you attended to begin claiming your Certificate of Appreciation.</p>
+
+      <form id="sessionForm" class="welcome-form">
+        <fieldset class="choice-fieldset">
+          <legend>Which session did you attend?</legend>
+          <label class="choice-card">
+            <input type="radio" name="session" value="Morning Session" required>
+            <span class="choice-mark" aria-hidden="true">☀</span>
+            <span class="choice-copy"><strong>Morning Session</strong><small>8:00 AM – 12:00 NN</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </label>
+          <label class="choice-card">
+            <input type="radio" name="session" value="Afternoon Session" required>
+            <span class="choice-mark" aria-hidden="true">◐</span>
+            <span class="choice-copy"><strong>Afternoon Session</strong><small>1:00 PM – 5:00 PM</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </label>
+        </fieldset>
+        <p id="sessionError" class="error-message" role="alert"></p>
+        <button class="button button-primary button-full" type="submit">Start <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="info-strip"><span class="info-icon" aria-hidden="true">ⓘ</span><p>Please select the session you attended. You will enter your full name and course on the next page.</p></div>
+    </section>
+    <footer class="site-footer">Certificate Claim Portal</footer>
+  </main>
+</body>
+</html>

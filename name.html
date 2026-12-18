@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Information | Certificate Claim Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="details">
+  <main class="page-shell form-shell">
+    <nav class="top-nav" aria-label="Page navigation"><a class="back-link" href="index.html">← Back to session selection</a><span class="step-label">STEP 2 OF 3</span></nav>
+    <section class="form-card">
+      <div class="step-number">02</div>
+      <p class="eyebrow">PARTICIPANT INFORMATION</p>
+      <h1>Enter your details</h1>
+      <p class="intro">Complete both fields below. Make sure your full name is spelled correctly before receiving your certificate.</p>
+      <div class="selected-session"><span class="session-icon" aria-hidden="true">✓</span><span><small>Selected session</small><strong id="selectedSession">Your selected session</strong></span></div>
+      <form id="detailsForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required-mark">*</span></label>
+          <input id="fullName" name="fullName" type="text" maxlength="80" placeholder="e.g. Juan Dela Cruz" autocomplete="name" required>
+          <p class="input-hint">Enter your complete name as you want it printed on your certificate.</p>
+        </div>
+        <div class="form-group">
+          <label for="course">Select Your Course <span class="required-mark">*</span></label>
+          <select id="course" name="course" required>
+            <option value="" selected disabled>Choose your course</option>
+            <option value="Hospitality Management">Hospitality Management</option>
+            <option value="Tourism Management">Tourism Management</option>
+            <option value="Hospitality Services Technology">Hospitality Services Technology</option>
+            <option value="Hospitality Technology">Hospitality Technology</option>
+          </select>
+        </div>
+        <p id="detailsError" class="error-message" role="alert"></p>
+        <button class="button button-primary button-full" type="submit">Receive Certificate <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <footer class="site-footer">Your information is used to prepare your certificate in this browser.</footer>
+  </main>
+</body>
+</html>
